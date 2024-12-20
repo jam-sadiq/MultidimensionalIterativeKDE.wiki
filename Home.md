@@ -1,0 +1,2 @@
+Welcome to the MultidimensionalIterativeKDE wiki!
+This repository combines Kernel Density Estimation (KDE) and selection effect modeling for analyzing multi-dimensional distributions using public gravitational wave data and customized Python scripts. 

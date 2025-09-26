@@ -18,3 +18,24 @@ Reweighted samples for m1–chi_eff in 2D histograms across three independent ru
 
 <img width="723" height="382" alt="iterative_01_min(Neff)CxyiterN" src="https://github.com/user-attachments/assets/29ad4724-13af-4c95-8db3-7c2ebe698a51" />
 
+
+
+## Iteration plots for Run 2
+<img width="721" height="382" alt="iterative_02_min(Neff)C01_iter_before_100" src="https://github.com/user-attachments/assets/77472e28-c04c-410d-ab71-fa739183198e" />
+
+
+<img width="723" height="382" alt="iterative_02_min(Neff)CxyiterN" src="https://github.com/user-attachments/assets/da10983e-2a49-43ba-9c7f-3374f690caff" />
+
+
+
+## Diagnostics for run 1
+
+<img width="640" height="480" alt="iterative_RUN01_sample_std_iters_RUN01" src="https://github.com/user-attachments/assets/18b9040a-a841-4853-8281-73cd4d1f195e" />
+
+
+
+<img width="640" height="480" alt="iterative_RUN01_sample_mean_iters_RUN01" src="https://github.com/user-attachments/assets/ad3e401d-c5c3-46ac-8003-8bbfaf801596" />
+
+
+### bandwidth z
+<img width="578" height="444" alt="iterative_01_bwz_iters" src="https://github.com/user-attachments/assets/32bd9702-db28-4a8a-b5b3-3907538227c0" />

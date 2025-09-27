@@ -68,7 +68,7 @@ run 3
 
 <img width="480" height="360" alt="iterative_RUN03_sample_mean_iters_RUN03" src="https://github.com/user-attachments/assets/7db6fe5d-e3cc-4aa1-b03a-f0d27680ca8b" />
 
-# Z bandwidth iterations
+## Z bandwidth iterations
 
 Run 1 
 

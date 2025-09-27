@@ -13,7 +13,8 @@ Reweighted samples for m1–chi_eff in 2D histograms across three independent ru
 <img width="574" height="444" alt="iterative_01_min(Neff)_iters" src="https://github.com/user-attachments/assets/f7aa187f-321f-4511-b8a5-94d626bc93ba" />
 
 ## run 2
-<img width="721" height="382" alt="iterative_02_min(Neff)C01_iter_before_100" src="https://github.com/user-attachments/assets/77472e28-c04c-410d-ab71-fa739183198e" />
+<img width="574" height="444" alt="iterative_02_min(Neff)_iters" src="https://github.com/user-attachments/assets/237860ef-11f5-4c6f-99da-8764c8f61073" />
+
 
 ## run 3
 <img width="574" height="452" alt="iterative_03_min(Neff)_iters" src="https://github.com/user-attachments/assets/e53baaf8-23ca-477c-93db-0594bbca2d19" />
@@ -23,7 +24,7 @@ Reweighted samples for m1–chi_eff in 2D histograms across three independent ru
 <img width="721" height="382" alt="iterative_01_min(Neff)C01_iter_before_100" src="https://github.com/user-attachments/assets/7f4bbfc3-028d-4640-8188-9be9de0b13dd" />
 
 ## run 2 
-<img width="728" height="382" alt="iterative_02_alphaC01_iter_after_100" src="https://github.com/user-attachments/assets/1f884fbb-5a75-43ed-9c34-6769b920ebf9" />
+<img width="721" height="382" alt="iterative_02_min(Neff)C01_iter_before_100" src="https://github.com/user-attachments/assets/ef285b79-9b92-47c0-9258-23a2f372629d" />
 
 ## run 3
 <img width="721" height="382" alt="iterative_03_min(Neff)C01_iter_before_100" src="https://github.com/user-attachments/assets/0220c533-bbe2-45b6-9d83-f6fc0bd53e04" />

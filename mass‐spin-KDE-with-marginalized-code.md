@@ -10,12 +10,13 @@ These are plots of last 750 iterations from the [iterative-run-output-file](http
   <img src="https://github.com/user-attachments/assets/2dbac44e-f65e-419a-ace0-9f7c9b383e84" width="48%" />
 </div>
 
-### We analytically integrate with respect to both chieff and m1(or m2) for these plots
+
 <div style="display: flex; justify-content: space-between;">
   <img src="https://github.com/user-attachments/assets/46a5abab-128a-4463-a64b-ae2bf2ee9ba8" width="48%" />
   <img src="https://github.com/user-attachments/assets/dd868f15-ec3c-4aaf-bb11-f9b19b7ba870" width="48%" />
 </div>
 
+### We analytically integrate with respect to both chieff and m1(or m2) for these plots
 <div style="display: flex; justify-content: space-between;">
   <img src="https://github.com/user-attachments/assets/a0283eb9-b409-4778-9455-aab4666e37d5" width="48%" />
   <img src="https://github.com/user-attachments/assets/029c55b3-1e89-401c-9831-34d2385ca8e0" width="48%" />

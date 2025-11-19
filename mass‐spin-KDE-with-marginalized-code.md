@@ -17,3 +17,9 @@ These are plots of last 500 iterations of new iterative file. On the left I have
   <img src="https://github.com/user-attachments/assets/a2bd1c47-8848-45ad-a63b-97cd35c43d73" width="48%" />
 </div>
 
+
+<div style="display: flex; justify-content: space-between;">
+  <img src="https://github.com/user-attachments/assets/a3d6efd4-1f9c-4b96-847c-8d8e163d5a11" width="48%" />
+  <img src="https://github.com/user-attachments/assets/e3ccae61-2fff-4271-b5c4-8aec4a598378" width="48%" />
+</div>
+

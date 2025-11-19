@@ -1,4 +1,4 @@
-These are plots of last 500 iterations of new iterative file. On the left I have plots using analytic  marginalization based code and on the right is with numerical integrated output from Tom's repo.
+These are plots of last 750 iterations from the [iterative-run-output-file](https://ldas-jobs.ligo.caltech.edu/~thomas.dent/o3/rates/iterkde/bbh/chieff/m1m2chieff_251008_mod/314_peprior_min_bw3_0.2_kde_iteration.hdf5) . On the left I have plots using analytic  marginalization based code and on the right is with numerical integrated output from this [repository](https://ldas-jobs.ligo.caltech.edu/~thomas.dent/o3/rates/iterkde/bbh/chieff/m1m2chieff_251008_mod/) 
 
 <div style="display: flex; justify-content: space-between;">
   <img src="https://github.com/user-attachments/assets/5008bffe-6552-453c-801f-edcc7545ee00" width="48%" />

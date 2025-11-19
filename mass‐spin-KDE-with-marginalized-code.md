@@ -15,7 +15,7 @@ These are plots of last 750 iterations from the [iterative-run-output-file](http
 </div>
 
 <div style="display: flex; justify-content: space-between;">
-  <img src=""https://github.com/user-attachments/assets/54845b64-7283-4fa3-93c9-33f12f8222d9" width="48%" />
+  <img src="https://github.com/user-attachments/assets/a0283eb9-b409-4778-9455-aab4666e37d5" width="48%" />
   <img src="https://github.com/user-attachments/assets/029c55b3-1e89-401c-9831-34d2385ca8e0" width="48%" />
 </div>
 

@@ -9,6 +9,8 @@ These are plots of last 750 iterations from the [iterative-run-output-file](http
   <img src="https://github.com/user-attachments/assets/543c448f-537e-400b-8515-fb964afb48ac" width="48%" />
   <img src="https://github.com/user-attachments/assets/2dbac44e-f65e-419a-ace0-9f7c9b383e84" width="48%" />
 </div>
+
+### We analytically integrate with respect to both chieff and m1(or m2) for these plots
 <div style="display: flex; justify-content: space-between;">
   <img src="https://github.com/user-attachments/assets/46a5abab-128a-4463-a64b-ae2bf2ee9ba8" width="48%" />
   <img src="https://github.com/user-attachments/assets/dd868f15-ec3c-4aaf-bb11-f9b19b7ba870" width="48%" />

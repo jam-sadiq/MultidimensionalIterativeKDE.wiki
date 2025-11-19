@@ -1,3 +1,19 @@
-These are plots of last 750 iterations of new iterative file. On the left I have plots using analytic  marginalization based code and on the right is with numerical integrated output from Tom's repo.
+These are plots of last 500 iterations of new iterative file. On the left I have plots using analytic  marginalization based code and on the right is with numerical integrated output from Tom's repo.
 
-<img width="800" height="600" alt="Combined_m_1_chieff_Rate_lin_2009" src="https://github.com/user-attachments/assets/901ac1c3-0377-4f99-b724-047c6c10f432" /> <img width="800" height="600" alt="Combined_m_1_chieff_Rate_times_m_2009" src="https://github.com/user-attachments/assets/72175908-ce9e-4f2d-9870-eeae4b48d510" />
+<div style="display: flex; justify-content: space-between;">
+  <img src="https://github.com/user-attachments/assets/5008bffe-6552-453c-801f-edcc7545ee00" width="48%" />
+  <img src="https://github.com/user-attachments/assets/4db4d617-5c85-4694-9598-5dd8acdc9b5b" width="48%" />
+</div>
+
+
+<div style="display: flex; justify-content: space-between;">
+  <img src="https://github.com/user-attachments/assets/838d738e-db9e-4d8d-a238-c7061907232c" width="48%" />
+  <img src="https://github.com/user-attachments/assets/cda10d98-88aa-4211-bf82-c507c28ab0fd" width="48%" />
+</div>
+
+
+<div style="display: flex; justify-content: space-between;">
+  <img src="https://github.com/user-attachments/assets/733f3c33-4ea2-4efa-a7a0-614f69aa2db8" width="48%" />
+  <img src="https://github.com/user-attachments/assets/a2bd1c47-8848-45ad-a63b-97cd35c43d73" width="48%" />
+</div>
+

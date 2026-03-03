@@ -47,12 +47,12 @@ The $1/\lambda_i$ in $\tilde{w}_i$ and the $\lambda_i$ from the z-integral cance
 $$\boxed{ \pi_i(x,y) = \frac{\exp\!\left(-\dfrac{h_x^2(x-X_i)^2 + h_y^2(y-Y_i)^2}{2\lambda_i^2}\right)}{\displaystyle\sum_j \exp\!\left(-\dfrac{h_x^2(x-X_j)^2 + h_y^2(y-Y_j)^2}{2\lambda_j^2}\right)} }$$
 
 ---
-
+which is same as marginalized 2D KDE 
 ## Results
 
 ### Mean
 
-$$\boxed{ \mu_z(x,y) = \sum_{i=1}^N \pi_i(x,y) \; Z_i }$$
+$$\boxed{ \mu_z(x,y) = \sum_{i=1}^N \pi_i(x,y)  Z_i }$$
 
 ### Variance
 
